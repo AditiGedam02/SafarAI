@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #f97316;
+  --color-dark: #1b1a17;
+  --color-surface: #ffffff;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-display: "Sora", system-ui, sans-serif;
+}
+
+:root {
+  --background: #f7f2ea;
+  --foreground: #1f1c18;
+  --surface: #ffffff;
+  --muted: #6b6a66;
+  --ring: #f97316;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1000px 600px at 8% -10%, #ffe8c8 0%, transparent 60%),
+    radial-gradient(900px 500px at 95% -5%, #dbeafe 0%, transparent 55%),
+    #f7f2ea;
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 1.25rem;
+  box-shadow: 0 25px 45px -20px rgba(15, 23, 42, 0.18);
+  backdrop-filter: blur(16px);
+}
+
+.floating-border {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  box-shadow: 0px 12px 40px rgba(18, 23, 38, 0.12);
+}
